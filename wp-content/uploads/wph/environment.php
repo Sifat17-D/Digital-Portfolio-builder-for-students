@@ -1,0 +1,3 @@
+<?php if ( ! defined( 'ABSPATH' ) ) exit; // Exit if accessed directly
+
+$environment_variable = '{"themes":{"1":{"themes_url":"https:\/\/sagor.webmatebd.com\/wp-content\/themes","use_child_theme":true,"main":{"folder_name":"inbio","mapped_name":""},"child":{"folder_name":"inbio-child","mapped_name":""}}},"allowed_paths":["\/home\/webmateb\/sagor.webmatebd.com\/wp-content\/themes"],"wordpress_directory":"","site_relative_path":"\/","cache_path":"\/home\/webmateb\/sagor.webmatebd.com\/wp-content\/cache\/wph\/"}'; ?>
